@@ -21,13 +21,13 @@ A production-ready **Retrieval-Augmented Generation (RAG)** system with advanced
   - Optimal chunk length (15%)
   - Metadata boosting (15%)
   - Diversity score (10%)
-- **+25% improvement** in retrieval precision
+  
 
 ###  **Intelligent Answer Generation**
 - **3 prompt strategies**: Basic, Detailed, Chain-of-Thought
 - **Smart context management** with query-aware truncation
 - **Confidence scoring** (0-1) to flag unreliable answers
-- **+35% improvement** in answer quality
+
 
 ###  **Performance Optimizations**
 - Embedding caching for fast index rebuilds
@@ -79,13 +79,13 @@ A production-ready **Retrieval-Augmented Generation (RAG)** system with advanced
 
 ---
 
-## 🚀 Quick Start
+##  Quick Start
 
 ### 1. Installation
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/optimized-rag-system.git
+git clone https://github.com/OnsRekik/optimized-rag-system.git
 cd optimized-rag-system
 
 # Create virtual environment
@@ -108,7 +108,7 @@ EMBEDDING_MODEL=sentence-transformers/all-MiniLM-L6-v2
 LLM_MODEL=google/flan-t5-base
 
 # OpenAI (optional)
-OPENAI_API_KEY=your_key_here
+OPENAI_API_KEY=your_key
 ```
 
 ### 3. Run the System
@@ -257,7 +257,7 @@ print(f"Confidence: {response['confidence']:.0%}")
 
 ---
 
-## 🎛️ Configuration
+##  Configuration
 
 ### FAISS Index Types
 
@@ -477,28 +477,5 @@ services:
 
 ---
 
-## 🤝 Contributing
 
-Contributions are welcome! Please follow these steps:
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
----
-
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
----
-
-## 🙏 Acknowledgments
-
-- [FAISS](https://github.com/facebookresearch/faiss) - Efficient similarity search
-- [Sentence Transformers](https://www.sbert.net/) - State-of-the-art embeddings
-- [FastAPI](https://fastapi.tiangolo.com/) - Modern web framework
-- [Streamlit](https://streamlit.io/) - Beautiful UI framework
 
